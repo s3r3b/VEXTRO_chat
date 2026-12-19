@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & JS build outputs
+.next/
+apps/web/.next/
+out/
+dist/
+.turbo/
+*.tsbuildinfo
+
+# Rust build artifacts
+target/
+
+# Testing & logs
+coverage/
+*.log
+
+# OS & environment
+.DS_Store
+.env*
+!.env.example
+!apps/*/.env.example
+

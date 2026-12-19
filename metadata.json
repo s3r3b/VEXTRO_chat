@@ -1,0 +1,6 @@
+{
+  "name": "VEXTRO",
+  "description": "Fundament monorepo komunikatora VEXTRO — Next.js, TypeScript, Rust/Axum oraz przygotowane warstwy pod przyszłą kryptografię E2EE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
